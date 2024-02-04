@@ -188,4 +188,196 @@ Because I prefer CLI's, validated configs again and then successfully tested LAN
 ![image](https://github.com/AinsleyPlayer/Sysadmin-2-265/assets/90421152/47146610-6d5f-47b4-8481-c91cf9a9c4a2)
 
 
+(End of Joe’s help)
+
+Turns out my box still nuked it because of some sort of uh oh ( I believe I clicked on Remote ‘Server Administration Tools’ first before clicking on ‘AD DS and AD LDS Tools’ and it screwed me over, so don’t do that)
+
+—-------------------------------------------------------------------------------------------------------------------------------
+ANYWAYS, we want to make sure our box is configured to the following:
+
+
+MGMT01 should have the IP address 10.0.5.10
+Gateway of 10.0.5.2
+DNS should be set to the ip of AD01 (10.0.5.5)
+Hostname should be set to mgmt01-ainsley
+
+And you should join it to your domain
+
+
+![image](https://github.com/AinsleyPlayer/Sysadmin-2-265/assets/90421152/b729666b-1b21-4054-93ad-7b887f2580f2)
+
+
+—--------------------------------------------------------------------------------------------------------------------------------------
+
+When logging back in log into ainsley\Administrator
+
+We are going to add a new server via right clicking on “all servers” and adding your ad server. 
+Turns out my box still nuked it because of some sort of uh oh ( I believe I clicked on Remote ‘Server Administration Tools’ first before clicking on ‘AD DS and AD LDS Tools’ and it screwed me over, so don’t do that)
+
+![image](https://github.com/AinsleyPlayer/Sysadmin-2-265/assets/90421152/2cb62c04-0f31-4224-8e8e-d08efafb19d4)
+
+
+
+---------------------------------------------------------------------------------------------------------------------------------------
+
+We will now be adding a new normal user and domain admin
+
+![image](https://github.com/AinsleyPlayer/Sysadmin-2-265/assets/90421152/0491f8bc-f3b4-40f7-8222-683f792af304)
+
+
+![image](https://github.com/AinsleyPlayer/Sysadmin-2-265/assets/90421152/0d76f7da-8ad8-4436-843e-820bf89ac0b7)
+
+
+![image](https://github.com/AinsleyPlayer/Sysadmin-2-265/assets/90421152/6db5bdd3-c1c1-492b-b520-af2f2f7e4e71)
+
+
+![image](https://github.com/AinsleyPlayer/Sysadmin-2-265/assets/90421152/a404fff3-1b97-4282-b557-9b4369811115)
+
+
+do the same thing, but now for our domain admin
+
+![image](https://github.com/AinsleyPlayer/Sysadmin-2-265/assets/90421152/e99306e7-d330-4f31-bd53-ef2e944eccdf)
+
+
+![image](https://github.com/AinsleyPlayer/Sysadmin-2-265/assets/90421152/26267cad-9a32-434b-b6df-088312e5313a)
+
+
+![image](https://github.com/AinsleyPlayer/Sysadmin-2-265/assets/90421152/7fc2e078-7692-4b29-834d-b51dca02db6d)
+
+
+![image](https://github.com/AinsleyPlayer/Sysadmin-2-265/assets/90421152/08c5555e-af67-450d-aa17-7e84485bc13e)
+
+
+--------------------------------------------------------------------------------------------------------------------------
+
+We will now be making a new reverse lookup zone
+
+![image](https://github.com/AinsleyPlayer/Sysadmin-2-265/assets/90421152/2b9c597a-4d35-40d1-b64d-819790de005b)
+
+
+![image](https://github.com/AinsleyPlayer/Sysadmin-2-265/assets/90421152/b26a228e-5e13-4514-9648-ff11bea4205b)
+
+
+![image](https://github.com/AinsleyPlayer/Sysadmin-2-265/assets/90421152/d26bbb34-c2df-4757-b23f-913bba3fcd31)
+
+
+![image](https://github.com/AinsleyPlayer/Sysadmin-2-265/assets/90421152/d9efb099-05d3-42e7-9b3e-fff98780608e)
+
+
+![image](https://github.com/AinsleyPlayer/Sysadmin-2-265/assets/90421152/2662da29-4559-4fb9-9f3e-ef8918a81a36)
+
+
+We will now be adding our boxes
+
+![image](https://github.com/AinsleyPlayer/Sysadmin-2-265/assets/90421152/17db5226-258c-4ca4-a067-583a7d6ddd5f)
+
+
+![image](https://github.com/AinsleyPlayer/Sysadmin-2-265/assets/90421152/d2973fde-dd59-4b9f-91d8-f3a4dddbc185)
+
+
+Do this for fw01 as well
+
+![image](https://github.com/AinsleyPlayer/Sysadmin-2-265/assets/90421152/3e6fca0a-ef4e-43a4-8f2f-9a89dfb7231f)
+
+
+and add a new PTR
+
+![image](https://github.com/AinsleyPlayer/Sysadmin-2-265/assets/90421152/2685b17d-c49b-4fce-8913-5bf3bcb12310)
+
+
+![image](https://github.com/AinsleyPlayer/Sysadmin-2-265/assets/90421152/4778299f-a59b-4f2d-ad5c-059980aa4793)
+
+
+Do this for mgmt01 as well
+
+![image](https://github.com/AinsleyPlayer/Sysadmin-2-265/assets/90421152/873b4011-09a3-4961-8947-59582c950639)
+
+
+--------------------------------------------------------------------------------------------------------------------------------------------
+
+Lastly before deliverables, we are adding our WKS01 to our domain
+
+We are going to change our dns from 8.8.8.8 to 10.0.5.5
+
+![image](https://github.com/AinsleyPlayer/Sysadmin-2-265/assets/90421152/42fd8a4c-2e2e-4b8a-8121-cf6270f1357d)
+
+
+After doing that we will be going into system
+
+
+![image](https://github.com/AinsleyPlayer/Sysadmin-2-265/assets/90421152/49cf68d7-57d3-44bd-b901-4b28a1217494)
+
+
+Go to "change settings"
+
+![image](https://github.com/AinsleyPlayer/Sysadmin-2-265/assets/90421152/c53d902f-9723-4666-962c-af02ae22b82d)
+
+
+![image](https://github.com/AinsleyPlayer/Sysadmin-2-265/assets/90421152/1649dba9-3e28-4da6-94ff-a8d495719c0c)
+
+
+![image](https://github.com/AinsleyPlayer/Sysadmin-2-265/assets/90421152/1e7fcb03-399c-42bc-9ed9-175f19d4775b)
+
+
+It will ask us to put in our credentials to change it, I changed it with ainsley.smith-adm
+
+![image](https://github.com/AinsleyPlayer/Sysadmin-2-265/assets/90421152/1e033753-7df7-4da8-b29f-26802cff5530)
+
+
+Success!
+
+
+Using Lily's lab helped me a lot, so I linked it here
+
+https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/wiki/Lab%E2%80%9001
+
+
+-------------------------------------------------------------------------------------------------
+
+Our deliverables are as follows:
+
+Deliverable 1 
+
+
+![image](https://github.com/AinsleyPlayer/Sysadmin-2-265/assets/90421152/028edd11-db9f-432a-b3fd-9be7d6a353c2)
+
+
+
+Explanation - Query of the active directory for my three Windows computers
+
+Deliverable 2
+
+
+![image](https://github.com/AinsleyPlayer/Sysadmin-2-265/assets/90421152/e8de27d0-3aba-4dcf-9d44-de160cc0394c)
+
+
+Explanation - Enumerate your two named Domain Users 
+
+Deliverable 3
+
+
+![image](https://github.com/AinsleyPlayer/Sysadmin-2-265/assets/90421152/6f9654fa-94a6-4ccc-a4db-839a36763b8e)
+
+
+Explanation -   Print your DNS Server address and DNS A Records.
+
+Deliverable 4
+
+
+![image](https://github.com/AinsleyPlayer/Sysadmin-2-265/assets/90421152/b3baa56d-c02e-4f0e-afd0-ddb3738cbfd1)
+
+
+Explanation - Check the first 3 hops of your route.  Your network route should go through fw01's LAN interface(10.0.5.2) to the WAN default gateway 10.0.17.2 and then out through the CYBER.LOCAL default gateway on the 192.168.4.0/24 Network.  You can use the powershell or the traditional tracert method.
+
+Deliverable 5
+
+
+![image](https://github.com/AinsleyPlayer/Sysadmin-2-265/assets/90421152/38fce6cf-cf3e-444e-a865-7a622101ff8c)
+
+
+Explanation - Deliverable 3 asked for A records.  Figure out how to enumerate all the PTR records.
+
+
+
+
 
