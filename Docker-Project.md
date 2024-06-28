@@ -33,3 +33,15 @@ And open a browser and type in ‘http://docker02-ainsley:9999/’ and see the p
 
 Test Video:
 
+
+
+
+
+
+
+
+
+
+https://www.docker.com/blog/how-to-use-the-official-nginx-docker-image/
+https://zomro.com/blog/faq/317-kak-ustanovit-nginx-v-docker-compose
+
