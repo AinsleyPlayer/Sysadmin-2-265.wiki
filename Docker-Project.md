@@ -34,7 +34,7 @@ And open a browser and type in ‘http://docker02-ainsley:9999/’ and see the p
 
 Docker compose file: https://github.com/AinsleyPlayer/Sysadmin-2-265/commit/f41198acb9ca74916fd42c95afbeb259b1beaa82
 
-Test Video:
+Test Video: https://champlain.instructuremedia.com/embed/959f65aa-1d0c-4131-9c73-ed86c34b0d15
 
 
 
